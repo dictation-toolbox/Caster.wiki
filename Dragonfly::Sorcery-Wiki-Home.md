@@ -1,5 +1,4 @@
-# Dragonfly::Sorcery
-## Features
+# Features
 * Easy setup
 * Element, programming helper
 * CCR for multiple languages, easily configure new languages
