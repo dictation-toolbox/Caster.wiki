@@ -1,6 +1,6 @@
 # Dragonfly::Sorcery Wiki 
 ## Features
-* Easy setup
+* [Easy setup](explosionduck.com/ds/)
 * Element, programming helper
 * CCR for multiple languages, easily configure new languages
 * Window management, Dragon management
