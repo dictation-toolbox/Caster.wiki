@@ -1,4 +1,4 @@
-# Explanation
+## Rationale
 Element is a tool intended to assist with difficult to type, difficult to say variable names. For example, at my last job, an often used variable name was "isctsh", which stood for "issue certificate shares". Other projects, like [VoiceCoder](https://groups.yahoo.com/neo/groups/VoiceCoder/info), tend to use string formatting functions in order to name variables, like this:
 
 "camel issue certificate shares" --> "issueCertificateShares"
@@ -9,7 +9,7 @@ That's great if you can write all your own code, but not so great if you have to
 2. It then sits on the right side of the screen, always on top, and switches files when you switch files in your IDE, displaying the list of scanned variable names. (In order for this functionality to work, your IDE does have to display the file name of the open file in the window title. I know this isn't always the case and plan to add manual switching.)
 3. You can insert them at the cursor by simply saying their number on the list. So, if "isctsh" was number five, to type "isctsh", you would simply say "get five".
 
-# Commands
+## Commands
 Sorcery comes with a set of commands to control Element. They are in _element.py, and are as follows.
 * "scroll to <n>": Scrolls to the nth item in the list.
 * "get <n>": Prints the nth item in the list.
@@ -24,5 +24,9 @@ Sorcery comes with a set of commands to control Element. They are in _element.py
 * "rescan directory": Re-scans the currently selected directory.
 * "filter strict": Re-scans the currently selected directory in strict mode.
 
-# Requirements
+## Requirements
 Element requires Bottle and Cherrypy. Both of these dependencies are covered in the [Sorcery easy install directions](http://explosionduck.com/ds/).
+
+## Planned Features
+* Aliasing: being able to say "issue certificate shares" rather than "get five" to insert the text "isctsh".
+* Search box, or some other way of dealing with long lists. I am open to suggestions here.
