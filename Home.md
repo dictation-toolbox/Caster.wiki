@@ -1,4 +1,4 @@
-# Dragonfly::Sorcery Wiki 
+# Dragonfly::Sorcery Manual
 ## Features
 * [Easy setup](http://explosionduck.com/ds/)
 * Element, programming helper
