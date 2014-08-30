@@ -30,3 +30,4 @@ Element requires Bottle and Cherrypy. Both of these dependencies are covered in 
 ## Planned Features
 * Aliasing: being able to say "issue certificate shares" rather than "get five" to insert the text "isctsh".
 * Search box, or some other way of dealing with long lists. I am open to suggestions here.
+* Manual file switching.
