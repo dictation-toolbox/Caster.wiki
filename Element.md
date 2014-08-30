@@ -20,12 +20,12 @@ That's great if you can write all your own code, but not so great if you have to
 
 ## Commands
 Sorcery comes with a set of commands to control Element. They are in _element.py, and are as follows.
-* "scroll to <n>": Scrolls to the nth item in the list.
-* "get <n>": Prints the nth item in the list.
-* "sticky list <n> to <n2>": Makes the nth item in the list the n2th item in the sticky list.
-* "sticky copy [<n>]": Makes the highlighted word in the text editor the nth item in the sticky list.
+* "scroll to \<n\>": Scrolls to the nth item in the list.
+* "get \<n\>": Prints the nth item in the list.
+* "sticky list \<n\> to \<n2\>": Makes the nth item in the list the n2th item in the sticky list.
+* "sticky copy [\<n\>]": Makes the highlighted word in the text editor the nth item in the sticky list.
 * "add word": Adds the highlighted word in the text editor to the list.
-* "remove word <n>": Removes the nth item from either the list or the sticky list.
+* "remove word \<n\>": Removes the nth item from either the list or the sticky list.
 * "search": Focuses the search box. Search box does nothing yet.
 * "extensions": Focuses the extensions box.
 * "scan new": Allows user to select a folder to scan; then scans the folder.
