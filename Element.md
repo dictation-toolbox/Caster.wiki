@@ -2,6 +2,7 @@
 
 **Contents**
 * [Rationale](#rationale)
+* [How It Works](#how-it-works)
 * [Commands](#commands)
 * [Requirements](#requirements)
 * [Planned Features](#planned-features)
@@ -14,7 +15,9 @@ Element is a tool intended to assist with difficult to type, difficult to say va
 
 "camel issue certificate shares" --> "issueCertificateShares"
 
-That's great if you can write all your own code, but not so great if you have to work with other people's code. Element handles the problem of arcane variable names by simply making a list of them and allowing you to choose which one you want. Here's how it works.
+That's great if you can write all your own code, but not so great if you have to work with other people's code. Element handles the problem of arcane variable names by simply making a list of them and allowing you to choose which one you want. 
+
+## How It Works
 
 1. It scans all the files in a directory of your choosing and makes a list of either all variable names (default) or all variable names that Dragon doesn't recognize as words (strict mode). Important: you must tell it which file types to scan by providing a comma separated list of file extensions in the Extensions box before scanning. Spaces don't matter.
 2. It then sits on the right side of the screen, always on top, and switches files when you switch files in your IDE, displaying the list of scanned variable names. (In order for this functionality to work, your IDE does have to display the file name of the open file in the window title. I know this isn't always the case and plan to add manual switching.)
