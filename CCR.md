@@ -1,4 +1,12 @@
 # Continuous Command Recognition
+
+**Contents**
+* [Introduction](#introduction)
+* [Rationale](#rationale)
+* [How It Works](#how-it-works)
+* [Adding and Editing CCR Modes](#adding-and-editing-ccr-modes)
+
+***
 ## Introduction
 For an introduction to CCR, check out [this video](http://www.youtube.com/watch?v=g3c5H7sAbBQ). The short version is, CCR allows you to speak sequential commands without pauses between them, greatly speeding up your ability to use commands in general.
 
@@ -12,5 +20,5 @@ Compatibility is handled by checking the mode(s) being enabled against the alrea
 
 ## Adding and Editing CCR Modes
 Adding a new CCR mode is as simple as adding a new text file to the data/ccr folder which follows two conventions:
-* The file must be named **config<something>.txt**. <something> will be the word that you speak to enable that mode in the enable and disable commands. For example, to enable the commands in confightml.txt, you would say "enable html".
+* The file must be named **config\<something\>.txt**. \<something\> will be the word that you speak to enable that mode in the enable and disable commands. For example, to enable the commands in confightml.txt, you would say "enable html".
 * In the file, curly braces and brackets for cmd.map, cmd.extras, and cmd.defaults do not go on the same line as the commands, extras, and defaults inside them.
