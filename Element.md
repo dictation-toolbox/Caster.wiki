@@ -1,3 +1,5 @@
+# Element, programming assistant
+
 **Contents**
 * [Rationale](#rationale)
 * [Commands](#commands)
