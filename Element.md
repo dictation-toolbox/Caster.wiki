@@ -1,4 +1,4 @@
-# Element, programming assistant
+# Element, programming helper
 
 **Contents**
 * [Rationale](#rationale)
@@ -10,7 +10,7 @@
 
 
 ## Rationale
-Element is a tool intended to assist with difficult to type, difficult to say variable names. For example, at my last job, an often used variable name was "isctsh", which stood for "issue certificate shares". Other projects, like [VoiceCoder](https://groups.yahoo.com/neo/groups/VoiceCoder/info), tend to use string formatting functions in order to name variables, like this:
+Element is a tool intended to assist with difficult to type, difficult to say variable/method/import names. For example, at my last job, an often used variable name was "isctsh", which stood for "issue certificate shares". Other projects, like [VoiceCoder](https://groups.yahoo.com/neo/groups/VoiceCoder/info), tend to use string formatting functions in order to name variables, like this:
 
 "camel issue certificate shares" --> "issueCertificateShares"
 
