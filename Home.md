@@ -1,5 +1,5 @@
 # Dragonfly::Sorcery Manual
-Dragonfly::Sorcery is a collection of tools intended to enable and speed up programming by voice.
+Dragonfly::Sorcery is a collection of tools intended to enable and speed up programming by voice. It makes use of [Natlink](http://qh.antenna.nl/unimacro/installation/installation.html) and [Dragonfly](https://code.google.com/p/dragonfly/) and requires Dragon NaturallySpeaking.
 ## Features
 * [Easy setup](http://explosionduck.com/ds/)
 * [Element](Element), programming helper
