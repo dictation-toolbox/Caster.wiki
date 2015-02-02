@@ -19,6 +19,5 @@ All CCR modes (.txt files) are stored in the [bin/data/ccr folder](https://githu
 Compatibility is handled by checking the mode(s) being enabled against the already enabled modes for identical commands, extras, or defaults. If duplicates in any of these categories are found, the new mode is incompatible.
 
 ## Adding and Editing CCR Modes
-Adding a new CCR mode is as simple as adding a new text file to the data/ccr folder which follows two conventions:
+Adding a new CCR mode is simple: add a new text file to the data/ccr folder which follows the _multiedit.py format and the following naming convention:
 * The file must be named **config\<something\>.txt**. \<something\> will be the word that you speak to enable that mode in the enable and disable commands. For example, to enable the commands in confightml.txt, you would say "enable html".
-* In the file, curly braces and brackets for cmd.map, cmd.extras, and cmd.defaults do not go on the same line as the commands, extras, and defaults inside them.
