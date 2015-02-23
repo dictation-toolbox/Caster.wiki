@@ -1,5 +1,7 @@
 # Element, programming helper
 
+**This feature is deprecated. Very soon, Caster will use Veldicott-style fuzzy string matching and Element will become nothing more than a viewer for scanned symbols.**
+
 **Contents**
 * [Rationale](#rationale)
 * [How It Works](#how-it-works)
