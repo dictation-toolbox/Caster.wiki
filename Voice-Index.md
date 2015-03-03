@@ -27,11 +27,13 @@ This page is intended to serve as an index of information related to Dragon Natu
 * https://web.archive.org/web/20141113151730/http://forums.steampowered.com/forums/showthread.php?t=1239646
 * http://www.extrahop.com/post/blog/programming-by-voice-staying-productive-without-harming-yourself/
 * http://voicecontrol.blogspot.nl/
+
 # sources and modules
 
 * https://github.com/t4ngo/dragonfly
 * https://code.google.com/p/dragonfly/ (old)
 * https://code.google.com/p/dragonfly-modules/ (old)
+
 # dragonfly and natlink documentation
 
 * http://dragonfly.readthedocs.org/en/latest/
@@ -42,6 +44,7 @@ This page is intended to serve as an index of information related to Dragon Natu
 * http://www.synapseadaptive.com/joel/welcomeapage.htm
 * http://www.synapseadaptive.com/joel/NatLinkTalk.ppt
 * http://www.synapseadaptive.com/joel/VoiceCoders.ppt ("Secrets of VDct" by Joel Gould)
+
 # other dragonfly repositories
 
 * https://github.com/dictation-toolbox
@@ -65,12 +68,14 @@ This page is intended to serve as an index of information related to Dragon Natu
 * https://github.com/jiqimaogou/NatLink-MacroSystem
 * https://github.com/tjanpool/myDragonflyScripts
 * https://github.com/m48/accessibility-macgyvering/tree/master/natlink
+
 # other related documents
 
 * http://www.knowbrainer.com/index.cfm/wiki/knowbrainer-dragon-and-computer-tweaks/
 * http://knowbrainer.com/index.cfm/wiki/dragon-naturallyspeaking-13-review/
 * http://alpacatechnologies.com/tiki-download_file.php?fileId=21 (VoiceCode academic paper)
 * http://njr.sabi.net/2014/04/13/creating-a-dictation-buffer/
+
 # open source and commercial Dragon add-ons
 
 * http://vocola.net
@@ -78,6 +83,7 @@ This page is intended to serve as an index of information related to Dragon Natu
 * http://www.ergoarchitect.com/ShowNumbersPlus.html
 * http://www.voicecomputer.com
 * https://github.com/nriley/DragonControl
+
 # video
 
 * http://www.youtube.com/watch?v=8SkdfdXWYaI (Tavis Rudd Pycon talk)
@@ -85,14 +91,17 @@ This page is intended to serve as an index of information related to Dragon Natu
 * https://www.youtube.com/watch?v=g3c5H7sAbBQ (explanation of continuous command recognition)
 * http://www.youtube.com/watch?v=LVAO8DXUnRI (a voice programmer)
 * http://vimeo.com/9156942 (tutorial on setting Dragonfly up -- outdated)
+
 # installation instructions
 
 * http://explosionduck.com/caster/install (Caster)
 * http://explosionduck.com/caster/install/dragonfly.html (Dragonfly)
+
 # legacy
 
 * http://www.westga.edu/~drocco/voice/NatLink/
 * https://web.archive.org/web/20110917000900/http://sean.wenzel.net/voicerecognition/index.epl
+
 # other
 
 * http://voicecode.io/
