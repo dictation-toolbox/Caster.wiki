@@ -23,6 +23,8 @@ If you're just getting started with voice programming, I suggest reading [this a
 * https://groups.google.com/forum/#!forum/dragonflyspeech
 * http://www.knowbrainer.com/forums/forum/categories.cfm?catid=25
 * http://handsfreecoding.org/
+* http://explosionduck.com/wp/introduction-to-voice-programming-part-two-open-source-speech-tools/
+* http://vocola.net/programming-by-voice-FAQ.html
 * https://web.archive.org/web/20130805104835/http://speechcomputing.com/forum
 * https://groups.google.com/forum/#!forum/comp.lang.beta
 * http://nuance-community.custhelp.com/hives/be1ac29547/summary
