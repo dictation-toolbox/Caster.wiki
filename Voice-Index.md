@@ -14,7 +14,9 @@
 10. [miscellaneous other](#other)
 
 # about
-This page is intended to serve as an index of information related to Dragon NaturallySpeaking, Dragonfly, voice programming, extending Dragon, and my own project, Caster. Below, you will find a collection of links related to those subjects.
+This page is intended to serve as an index of information related to Dragon NaturallySpeaking, Dragonfly, voice programming, extending Dragon, and my own project, [Caster](https://github.com/synkarius/caster). Below, you will find a collection of links related to those subjects.
+
+If you're just getting started with voice programming, I suggest reading [this article](http://explosionduck.com/wp/introduction-to-voice-programming-part-two-open-source-speech-tools/) and [this FAQ](http://vocola.net/programming-by-voice-FAQ.html) to get the lay of the land.
 
 # forums, community, publicity
 
