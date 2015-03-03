@@ -2,7 +2,7 @@
 Caster is a collection of tools intended to enable and speed up programming by voice. It makes use of [Natlink](http://qh.antenna.nl/unimacro/installation/installation.html) and [Dragonfly](https://code.google.com/p/dragonfly/) and requires Dragon NaturallySpeaking or WSR.
 ## Features
 * [Easy setup](http://explosionduck.com/caster/install)
-* [Element](Element), programming helper
+* Fuzzy string matching for symbols
 * [CCR for multiple languages](CCR), easily configure new languages
 * Sikuli integration
 * Four additional mouse navigation modes
