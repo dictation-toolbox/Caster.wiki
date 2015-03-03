@@ -1,19 +1,19 @@
 # contents
 
-1. about this page
-1. forums, community, publicity
-1. sources and modules
-1. documentation
-1. repositories
-1. other documents
-1. DNS add-ons, commercial and free
-1. video
-1. installation instructions (dragonfly and caster)
-1. caster wiki
-1. legacy links
-1. miscellaneous other
-1. about
+1. [about this page](#about)
+2. [forums, community, publicity](#forums-community-publicity) 
+2. [sources and modules](#sources-and-modules) 
+3. [documentation](#dragonfly-and-natlink-documentation) 
+4. [repositories](#other-dragonfly-repositories) 
+5. [other documents](#other-related-documents)
+6. [DNS add-ons, commercial and free](#open-source-and-commercial-dragon-add-ons)
+7. [video](#video)
+8. [installation instructions](#installation-instructions) (dragonfly and caster)
+9. [caster wiki](https://github.com/synkarius/caster/wiki)
+9. [legacy links](#legacy)
+10. [miscellaneous other](#other)
 
+# about
 This page is intended to serve as an index of information related to Dragon NaturallySpeaking, Dragonfly, voice programming, extending Dragon, and my own project, Caster. Below, you will find a collection of links related to those subjects.
 
 # forums, community, publicity
