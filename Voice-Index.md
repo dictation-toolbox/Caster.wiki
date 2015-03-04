@@ -53,6 +53,7 @@ If you're just getting started with voice programming, I suggest reading [this a
 
 * https://github.com/dictation-toolbox
 * https://github.com/russell/damselfly
+* https://github.com/chajadan/DragonflyRules
 * https://github.com/codebold/hiccup
 * https://github.com/ccowan/code-by-voice
 * https://github.com/simianhacker/code-by-voice
