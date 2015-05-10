@@ -60,6 +60,7 @@ If you're just getting started with voice programming, I suggest reading [this a
 * https://github.com/simianhacker/code-by-voice
 * https://github.com/davitenio/dragonfly-macros
 * https://github.com/saltlakeryan/dragonfly-rules
+* https://github.com/Taraxicum/dragonfly-rules
 * https://github.com/wolfmanstout/dragonfly-commands
 * https://github.com/poppe1219/dragonfly-scripts
 * http://code.ohloh.net/project?pid=YwZsjw4lsms&prevcid=1&cid=NfME9QgiIC4&fp=194084&projSelected=true
