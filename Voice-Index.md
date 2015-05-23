@@ -11,7 +11,8 @@
 8. [installation instructions](#installation-instructions) (dragonfly and caster)
 9. [caster wiki](https://github.com/synkarius/caster/wiki)
 9. [legacy links](#legacy)
-10. [miscellaneous other](#other)
+10. [troubleshooting](#troubleshooting)
+11. [miscellaneous other](#other)
 
 # about
 This page is intended to serve as an index of information related to Dragon NaturallySpeaking, Dragonfly, voice programming, extending Dragon, and my own project, [Caster](https://github.com/synkarius/caster). Below, you will find a collection of links related to those subjects.
@@ -108,6 +109,10 @@ If you're just getting started with voice programming, I suggest reading [this a
 
 * http://www.westga.edu/~drocco/voice/NatLink/
 * https://web.archive.org/web/20110917000900/http://sean.wenzel.net/voicerecognition/index.epl
+
+# troubleshooting
+
+* [The "Cannot load compatibility module support" Error](https://github.com/simianhacker/code-by-voice/issues/2)
 
 # other
 
