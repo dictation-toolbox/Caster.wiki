@@ -83,14 +83,22 @@ If you're just getting started with voice programming, I suggest reading [this a
 * http://knowbrainer.com/index.cfm/wiki/dragon-naturallyspeaking-13-review/
 * http://alpacatechnologies.com/tiki-download_file.php?fileId=21 (VoiceCode academic paper)
 * http://njr.sabi.net/2014/04/13/creating-a-dictation-buffer/
+* http://shorttalk-emacs.sourceforge.net/ShortTalk/quickref.pdf
+* 
 
 # open source and commercial Dragon add-ons
 
 * http://vocola.net
+* http://voicecode.io
 * http://sourceforge.net/projects/voicecode
 * http://www.ergoarchitect.com/ShowNumbersPlus.html
 * http://www.voicecomputer.com
 * https://github.com/nriley/DragonControl
+* http://www.freesr.org
+* http://www.pcbyvoice.com/shop/pcbyvoice-speechstart-plus
+* http://www.knowbrainer.com
+* http://redstartsystems.com
+* http://www.speechutilities.com/SayWhatPro/index.htm
 
 # video
 
@@ -116,7 +124,6 @@ If you're just getting started with voice programming, I suggest reading [this a
 
 # other
 
-* http://voicecode.io/
 * http://pydev.org/manual_adv_remote_debugger.html
 * http://nuancedev.github.io/samples/http/python/
 * http://ergoemacs.org/emacs/emacs_hand_pain_celebrity.html
