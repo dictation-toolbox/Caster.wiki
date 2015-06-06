@@ -7,6 +7,8 @@ Caster is a collection of tools intended to enable and speed up programming by v
 * Sikuli integration
 * Four additional mouse navigation modes
 * Text navigation by templates and punctuation-seek
+* Asynchronous and context seeking actions
+* Spec reduction via NodeRule (WIP)
 * Configurable settings
 * Ergonomic break alarm (optional)
 * Automatic fix macro for Dragon double first letter, other Dragon enhancements
