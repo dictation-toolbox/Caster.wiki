@@ -1,7 +1,7 @@
 # Caster Manual
 Caster is a collection of tools intended to enable and speed up programming by voice. It makes use of [Natlink](http://qh.antenna.nl/unimacro/installation/installation.html) and [Dragonfly](https://code.google.com/p/dragonfly/) and requires Dragon NaturallySpeaking or WSR.
 ## Features
-* [Easy setup](http://explosionduck.com/caster/install)
+* [[Easy setup|setup]]
 * [[Fuzzy string matching for symbols|pita]]
 * [["Alias" Commands|alias]] - on-the-fly commands created by highlighting stuff
 * [["Record From History"|record]] - turn previously spoken commands into macros
