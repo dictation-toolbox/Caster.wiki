@@ -12,4 +12,4 @@ With the vanilla version of the `alias` command, `<something>` is the spec of th
 There are two differences with the `chain` version of the `alias` command. The first is that you don't have to speak the spec. A box will pop up and ask you for it. The second is that commands created with the `chain` version will be incorporated into the active CCR set, meaning, they'll be chainable with the other active CCR commands.
 
 ## Deleting Them
-You can delete alias commands either by editing your "configaliases.txt" file directly, or by simply saying "delete aliases". Doing the latter will wipe out both vanilla and chain aliases.
+You can delete alias commands either by editing your "configaliases.txt" file manually, or by simply saying "delete aliases". Doing the latter will wipe out both vanilla and chain aliases.
