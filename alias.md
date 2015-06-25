@@ -13,3 +13,6 @@ There are two differences with the `chain` version of the `alias` command. The f
 
 ## Deleting Them
 You can delete alias commands either by editing your "configaliases.txt" file manually, or by simply saying "delete aliases". Doing the latter will wipe out both vanilla and chain aliases.
+
+## Enabling Them
+Aliases are not enabled by default. After creating your first alias command, you'll have to say "enable aliases". Aliases are a CCR module, and work like the rest of the CCR modules in this regard.
