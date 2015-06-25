@@ -3,6 +3,8 @@ Caster is a collection of tools intended to enable and speed up programming by v
 ## Features
 * [Easy setup](http://explosionduck.com/caster/install)
 * [[Fuzzy string matching for symbols|pita]]
+* [["Alias" Commands|alias]] - on-the-fly commands created by highlighting stuff
+* [["Record From History"|record]] - turn previously spoken commands into macros
 * [CCR for multiple languages](CCR), easily configure new languages
 * [[Sikuli|sikuli]] integration
 * Four additional [[mouse navigation modes|mouse]]
