@@ -1,4 +1,11 @@
 # NodeRule
+**Contents**
+* [What and Why](#what-and-why)
+* [Integration With the Status Window](#integration-with-the-status-window)
+* [Current Limitations](#current-limitations)
+* [How to Create and Register a Node](#how-to-create-and-register-a-node)
+
+***
 ## What and Why
 
 Dragon NaturallySpeaking has a limit of about 550 specs per active CCR grammar. After that, a BadGrammar error will occur. NodeRule is a way to sidestep that limit. By packing specs into nodes in a tree, and only activating part of the tree at a given time, it's possible to pack thousands of specs into a single grammar.
@@ -61,4 +68,4 @@ A few more examples:
 The topmost node will be treated a little differently than the rest.
 * Its text/spec will not be used to create any commands. They will be ignored in this regard. Instead, its text will be used to create the enable/disable commands if you register it with CCR.
 * Its immediate children will be treated as top-level nodes, and it is to them that the NodeRule will reset, when it resets.
-* A NodeRule can be added to a normal Dragonfly grammar. If you wish to add one to the global Caster CCR grammar, register it by adding it to the list in [_nodes.py](https://github.com/synkarius/caster/blob/master/caster/lib/dfplus/hint/_nodes.py).
+* A NodeRule can be added to a normal Dragonfly grammar. If you wish to add one to the global Caster CCR grammar, register it by adding its HintNode to the list in [_nodes.py](https://github.com/synkarius/caster/blob/master/caster/lib/dfplus/hint/_nodes.py). Then, a NodeRule will be generated for that HintNode the next time you reboot Dragon NaturallySpeaking, and you can enable or disable it by saying "enable \<topmost node name\>" or "disable \<topmost node name\>".
