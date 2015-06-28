@@ -25,6 +25,8 @@ RegisteredAction has a number of optional parameters which affect its processing
 * `rundo` - another Dragonfly action which is used to undo the base action (not implemented yet)
 * `show` - whether or not to show the `rdescript` in the status window
 
+RegisteredAction can be shortened to `R`.
+
 ## ContextSeeker
 A ContextSeeker requires the context of other context stack actions in order to determine how it should execute. It can look backward at previously spoken commands, or not execute immediately and wait for future commands to be spoken. 
 
