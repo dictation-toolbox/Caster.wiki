@@ -44,6 +44,14 @@ A few points about the ContextSet:
 * `parameters` - The first optional parameter, is a parameter or list of parameters which will be passed to the outcome function (the second parameter). If the ContextSeeker has its `use_spoken` parameter set to True, this optional parameter will be overridden by the text of the spoken words (not the spec necessarily) of the triggering RegisteredAction or other context stack action. More on this below.
 * `consume` - This is simply whether or not the triggering action should be executed. True means it shouldn't be executed.
 
+A few points about the ContextLevel, starting with an example:
+
+    ContextLevel([
+        ContextSet(["hello", "goodbye"], Text, "greeting"), 
+        ContextSet(["banana"], myfunction, -1), 
+        ContextSet(["apple"], otherfunction)
+                ])
+
 A ContextSeeker can have multiple ContextLevels in both its backward list and its forward list. For each level added to the backward or forward list, a ContextSeeker will look backward or forward on the context stack one more command. For instance, if a ContextSeeker has two ContextLevels in its forward list, it will not execute until two more commands have been spoken after it, each of which can have some impact on how it executes via the ContextSets being triggered by RegisteredActions' `rspec`s.
 
 Some examples:
