@@ -75,7 +75,9 @@ Some examples:
 ContextSeeker optional parameters:
 * `rspec` - same as RegisteredAction
 * `rdescript` - same as RegisteredAction
-* `use_spoken` - if this is True, a list of tuples will be passed to the outcome function of the selected ContextSet, overriding any parameters passed in via the `parameters` parameter. The first value of each tuple will be a string, one of the spoken words (not the spec necessarily) of the command that selected the ContextSet. For instance, if the following RegisteredAction command
+* `use_spoken` - if this is True, a list of tuples will be passed to the outcome function of the selected ContextSet, overriding any parameters passed in via the `parameters` parameter. The first value of each tuple will be a string, one of the spoken words (not the spec necessarily) of the command that selected the ContextSet. 
+
+For instance, if the following RegisteredAction command
 
     "my trigger %(dictation)s":        RegisteredAction(Key("a"), rspec="banana")
 
