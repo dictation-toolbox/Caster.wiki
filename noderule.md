@@ -29,6 +29,8 @@ If I then speak spec (a), it's effect occurs, and the NodeRule updates itself so
 
 ![](https://github.com/synkarius/caster/blob/master/caster/doc/img/noderule2.png) 
 
+If I had spoken (a d) instead, only (m) would have been available next.
+
 The NodeRule will reset itself to its initial state if either any of the final nodes are spoken or, if any unrelated [[Context Stack|contextstack]] action is spoken.
 
 ## Integration With the Status Window
@@ -39,4 +41,20 @@ Currently, NodeRule is only capable of performing Dragonfly Text actions, but th
 
 ## How to Create and Register a Node
 ### Making Your Own `HintNode`
+To create a NodeRule, you first have to create a [HintNode](https://github.com/synkarius/caster/blob/master/caster/lib/dfplus/hint/hintnode.py) which will be passed into the NodeRule constructor. For examples, look at the [nodes directory](https://github.com/synkarius/caster/tree/master/caster/lib/dfplus/hint/nodes). A HintNode basically looks like this:
+
+    HintNode("<text to print>", [<child nodes>], ["<spec 1>", "<spec 2 etc.>"])
+
+Some further explanation:
+* `<text to print>` - a string, the same thing that would be passed into the constructor of a Dragonfly Text action. Extras and defaults will be generated automatically for Dictation and IntegerRef Dragonfly types. Choices and other Dragonfly extras are not supported yet. To use Dictation and IntegerRef in your HintNode text, just add `%(whatever)s` or `%(whatever)d`, just like you would in Dragonfly. Make sure to include the corresponding `<whatever>` in the HintNode's spec list if you put extras in the text.
+* `<child nodes>` - a list of HintNodes, which may themselves have child nodes, etc.
+* `<spec 1> etc.` - a list of specs. In Dragonfly, you could use the `|` operator for this. With HintNode, it should be a list instead. The spec list is optional and will be created from the text if it is not provided and the text is pronounceable.
+
+A few more examples:
+
+    HintNode("hello node", [], ["hello node"])
+    HintNode("goodbye", [])
+    HintNode("has children", [HintNode("Fred", []), HintNode("Sally", [])])
+    HintNode("has an integer extra %(i)d", [], ["something <i>"])
+
 ### Registering Your NodeRule with CCR (optional)
