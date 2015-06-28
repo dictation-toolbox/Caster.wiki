@@ -44,13 +44,15 @@ A few points about the ContextSet:
 * `parameters` - The first optional parameter, is a parameter or list of parameters which will be passed to the outcome function (the second parameter). If the ContextSeeker has its `use_spoken` parameter set to True, this optional parameter will be overridden by the text of the spoken words (not the spec necessarily) of the triggering RegisteredAction or other context stack action. More on this below.
 * `consume` - This is simply whether or not the triggering action should be executed. True means it shouldn't be executed.
 
-A few points about the ContextLevel, starting with an example:
+ContextLevel example:
 
     ContextLevel([
         ContextSet(["hello", "goodbye"], Text, "greeting"), 
         ContextSet(["banana"], myfunction, -1), 
         ContextSet(["apple"], otherfunction)
                 ])
+
+** Back To ContextSeeker **
 
 A ContextSeeker can have multiple ContextLevels in both its backward list and its forward list. For each level added to the backward or forward list, a ContextSeeker will look backward or forward on the context stack one more command. For instance, if a ContextSeeker has two ContextLevels in its forward list, it will not execute until two more commands have been spoken after it, each of which can have some impact on how it executes via the ContextSets being triggered by RegisteredActions' `rspec`s.
 
@@ -69,3 +71,22 @@ Some examples:
                                                    L(S(["ashes", "charcoal"], Text, "ashes2 %(text)s "),
                                                      S(["bravery"], Text, "bravery2 %(text)s "))
                                                    ]),
+
+ContextSeeker optional parameters:
+* `rspec` - same as RegisteredAction
+* `rdescript` - same as RegisteredAction
+* `use_spoken` - if this is True, a list of tuples will be passed to the outcome function of the selected ContextSet, overriding any parameters passed in via the `parameters` parameter. The first value of each tuple will be a string, one of the spoken words (not the spec necessarily) of the command that selected the ContextSet. For instance, if the following RegisteredAction command
+
+    "my trigger %(dictation)s":        RegisteredAction(Key("a"), rspec="banana")
+
+were used to trigger the following ContextSeeker, 
+
+    "seek":                            ContextSeeker(None, [
+                                            L([S(["banana"], fn1, "fruit"), S(["apple"], fn2)])
+                                                            ])
+
+then instead of function `fn1` receiving the string "fruit", it would receive a list of tuples that look like this:
+
+    [("my", 1), ("trigger", 1), ("<dictation word 1>", 1000000), ("<dictation word 2>", 1000000)]
+
+The second value in each of the tuples is a Dragonfly code describing what sort of word the first is.
