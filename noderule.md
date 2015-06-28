@@ -53,8 +53,7 @@ To create a NodeRule, you first have to create a [HintNode](https://github.com/s
     HintNode("<text to print>", [<child nodes>], ["<spec 1>", "<spec 2 etc.>"])
 
 Some further explanation:
-* `<text to print>` - a string, the same thing that would be passed into the constructor of a Dragonfly Text action. Extras and defaults will be generated automatically for Dictation and IntegerRef Dragonfly types. Choices and other Dragonfly extras are not supported yet. To use Dictation and IntegerRef in your HintNode text, just add 
-`%(whatever)s` or `%(whatever)d`, just like you would in Dragonfly. Make sure to include the corresponding `<whatever>` in the HintNode's spec list if you put extras in the text.
+* `<text to print>` - a string, the same thing that would be passed into the constructor of a Dragonfly Text action. Extras and defaults will be generated automatically for Dictation and IntegerRef Dragonfly types. Choices and other Dragonfly extras are not supported yet. To use Dictation and IntegerRef in your HintNode text, just add either `%(whatever)s` or `%(whatever)d` to the text, just like you would in Dragonfly. Make sure to include the corresponding `<whatever>` in the HintNode's spec list if you put extras in the text.
 * `<child nodes>` - a list of HintNodes, which may themselves have child nodes, etc.
 * `<spec 1> etc.` - a list of specs. In Dragonfly, you could use the `|` operator for this. With HintNode, it should be a list instead. The spec list is optional and will be created from the text if it is not provided and the text is pronounceable.
 
