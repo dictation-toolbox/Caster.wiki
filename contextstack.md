@@ -24,3 +24,26 @@ RegisteredAction has a number of optional parameters which affect its processing
 * `rdescript` - the description of this command which will appear in the status window if it is active
 * `rundo` - another Dragonfly action which is used to undo the base action (not implemented yet)
 * `show` - whether or not to show the `rdescript` in the status window
+
+## ContextSeeker
+A ContextSeeker requires the context of other context stack actions in order to determine how it should execute. It can look backward at previously spoken commands, or not execute immediately and wait for future commands to be spoken. 
+
+Its constructor requires either or both of two lists, and has a bunch of optional parameters. The first list is a list of ContextLevels with which to look backward; the second is the same sort of list, with which to look forward.
+
+**ContextLevel and ContextSet**
+
+A ContextLevel is a set of possible outcomes which can be triggered by a RegisteredAction or other context stack action. Each outcome is called a ContextSet. Each ContextSet requires a set of trigger words to select it with, an outcome, and optionally some other parameters. It looks like one of these:
+
+    ContextSet(["hello", "goodbye"], Text, "greeting"), 
+    ContextSet(["banana"], myfunction, -1), 
+    ContextSet(["apple"], otherfunction)
+
+A few points about the ContextSet:
+* `specTriggers` - The trigger words in the first parameter will be matched against the `rspec` from RegisteredAction. So if you have a RegisteredAction with `rspec="banana"`, it will trigger the second of the three ContextSets above.
+* `f` - The second parameter, the outcome, can be a Python function or any of the following Dragonfly actions: Text, Key, Mimic, Function, Paste.
+* `parameters` - The first optional parameter, is a parameter or list of parameters which will be passed to the outcome function (the second parameter). If the ContextSeeker has its `use_spoken` parameter set to True, this optional parameter will be overridden by the text of the spoken words (not the spec necessarily) of the triggering RegisteredAction or other context stack action. More on this below.
+* `consume` - This is simply whether or not the triggering action should be executed. True means it shouldn't be executed.
+
+A ContextSeeker can have multiple ContextLevels in both its backward list and its forward list. For each level added to the backward or forward list, a ContextSeeker will look backward or forward on the context stack one more command. For instance, if a ContextSeeker has two ContextLevels in its forward list, it will not execute until two more commands have been spoken after it, each of which can have some impact on how it executes via the ContextSets being triggered by RegisteredActions' `rspec`s.
+
+Some examples:
