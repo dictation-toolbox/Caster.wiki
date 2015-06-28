@@ -41,7 +41,7 @@ A ContextLevel is a set of possible outcomes which can be triggered by a Registe
     ContextSet(["apple"], otherfunction)
 
 A few points about the ContextSet:
-* `specTriggers` - The trigger words in the first parameter will be matched against the `rspec` from RegisteredAction. So if you have a RegisteredAction with `rspec="banana"`, it will trigger the second of the three ContextSets above.
+* `specTriggers` - The trigger words in the first parameter will be matched against the `rspec` from RegisteredAction. So if you have a RegisteredAction with `rspec="banana"`, it will trigger the second of the three ContextSets above. `rspec="hello"` or `rspec="goodbye"` would trigger the first.
 * `f` - The second parameter, the outcome, can be a Python function or any of the following Dragonfly actions: Text, Key, Mimic, Function, Paste.
 * `parameters` - The first optional parameter, is a parameter or list of parameters which will be passed to the outcome function (the second parameter). If the ContextSeeker has its `use_spoken` parameter set to True, this optional parameter will be overridden by the text of the spoken words (not the spec necessarily) of the triggering RegisteredAction or other context stack action. More on this below.
 * `consume` - This is simply whether or not the triggering action should be executed. True means it shouldn't be executed.
