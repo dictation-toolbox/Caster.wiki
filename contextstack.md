@@ -56,7 +56,7 @@ ContextLevel example:
 
 **Back To ContextSeeker**
 
-A ContextSeeker can have multiple ContextLevels in both its backward list and its forward list. For each level added to the backward or forward list, a ContextSeeker will look backward or forward on the context stack one more command. For instance, if a ContextSeeker has two ContextLevels in its forward list, it will not execute until two more commands have been spoken after it, each of which can have some impact on how it executes via the ContextSets being triggered by RegisteredActions' `rspec`s.
+A ContextSeeker can have multiple ContextLevels in both its backward list and its forward list. For each level added to the backward or forward list, a ContextSeeker will look backward or forward on the context stack one more command. For instance, if a ContextSeeker has two ContextLevels in its forward list, it will not execute until two more commands have been spoken after it, each of which can have some impact on how it executes via the ContextSets being selected by RegisteredActions' `rspec`s.
 
 ContextLevel can be shortened to `L`. ContextSet can be shortened to `S`.
 
