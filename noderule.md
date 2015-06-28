@@ -58,3 +58,7 @@ A few more examples:
     HintNode("has an integer extra %(i)d", [], ["something <i>"])
 
 ### Registering Your NodeRule with CCR (optional)
+The topmost node will be treated a little differently than the rest.
+* Its text/spec will not be used to create any commands. They will be ignored in this regard. Instead, its text will be used to create the enable/disable commands if you register it with CCR.
+* Its immediate children will be treated as top-level nodes, and it is to them that the NodeRule will reset, when it resets.
+* A NodeRule can be added to a normal Dragonfly grammar. If you wish to add one to the global Caster CCR grammar, register it by adding it to the list in [_nodes.py](https://github.com/synkarius/caster/blob/master/caster/lib/dfplus/hint/_nodes.py).
