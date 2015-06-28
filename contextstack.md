@@ -54,4 +54,18 @@ A few points about the ContextLevel, starting with an example:
 
 A ContextSeeker can have multiple ContextLevels in both its backward list and its forward list. For each level added to the backward or forward list, a ContextSeeker will look backward or forward on the context stack one more command. For instance, if a ContextSeeker has two ContextLevels in its forward list, it will not execute until two more commands have been spoken after it, each of which can have some impact on how it executes via the ContextSets being triggered by RegisteredActions' `rspec`s.
 
+ContextLevel can be shortened to `L`. ContextSet can be shortened to `S`.
+
 Some examples:
+
+    "backward seeker":              ContextSeeker([L(S(["ashes", "charcoal"], Text, "ashes1"),
+                                                     S(["bravery"], Text, "bravery1")),
+                                                   L(S(["ashes", "charcoal"], Text, "ashes2"),
+                                                     S(["bravery"], Text, "bravery2"))
+                                                   ], None),
+    "forward seeker [<text>]":      ContextSeeker(None,
+                                                  [L(S(["ashes", "charcoal"], Text, "ashes1 %(text)s "),
+                                                     S(["bravery"], Text, "bravery1 %(text)s ")),
+                                                   L(S(["ashes", "charcoal"], Text, "ashes2 %(text)s "),
+                                                     S(["bravery"], Text, "bravery2 %(text)s "))
+                                                   ]),
