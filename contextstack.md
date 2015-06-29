@@ -96,3 +96,17 @@ then instead of function `fn1` receiving the string "fruit", it would receive a 
     [("my", 1), ("trigger", 1), ("<dictation word 1>", 1000000), ("<dictation word 2>", 1000000)]
 
 The second value in each of the tuples is a Dragonfly code describing what sort of word the first is.
+
+## AsynchronousAction
+
+AsynchronousAction is a specialized kind of ContextSeeker. It only has one ContextLevel and one ContextSet, in the forward list, and it continually repeats its lone outcome until one of three things occurs.
+
+1. the terminating command is spoken (the terminating command is any of the trigger words in the first ContextSet)
+2. a success condition is met (the outcome function returns True)
+3. it runs a predetermined number of times (set in the parameters)
+
+AsynchronousAction optional parameters:
+* `time_in_seconds` - time between repetitions of repeating function
+* `repetitions` - max repetitions
+* `rdescript` - same as RegisteredAction
+* `blocking` - does it block other context stack actions until it completes
