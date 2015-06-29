@@ -60,6 +60,8 @@ A ContextSeeker can have multiple ContextLevels in both its backward list and it
 
 ContextLevel can be shortened to `L`. ContextSet can be shortened to `S`.
 
+If a RegisteredAction command is spoken which selects none of the ContextSets for a given ContextLevel, that ContextLevel will default to the first ContextSet.
+
 Some examples:
 
     "backward seeker":              ContextSeeker([L(S(["ashes", "charcoal"], Text, "ashes1"),
