@@ -110,3 +110,11 @@ AsynchronousAction optional parameters:
 * `repetitions` - max repetitions
 * `rdescript` - same as RegisteredAction
 * `blocking` - does it block other context stack actions until it completes
+
+AsynchronousAction also has the special property that you can use `time_in_seconds` and `repetitions` as IntegerRef extras in the spec, and they will override the defaults or whatever is set in the constructor.
+
+Example AsynchronousActions:
+
+    "press right repeatedly":        AsynchronousAction(L([S(["cancel", Key, "right"])]), 
+                                             repetitions=100, blocking=False), 
+    "print time <time_in_seconds>":  AsynchronousAction(L([S(["stop"], fn_print_time)]))
