@@ -58,25 +58,11 @@ ContextLevel can be shortened to `L`. ContextSet can be shortened to `S`.
 
 If a RegisteredAction command is spoken which selects none of the ContextSets for a given ContextLevel, that ContextLevel will default to the first ContextSet.
 
-Some examples:
-
-    "backward seeker":              ContextSeeker([L(S(["ashes", "charcoal"], Text, "ashes1"),
-                                                     S(["bravery"], Text, "bravery1")),
-                                                   L(S(["ashes", "charcoal"], Text, "ashes2"),
-                                                     S(["bravery"], Text, "bravery2"))
-                                                   ], None),
-    "forward seeker [<text>]":      ContextSeeker(None,
-                                                  [L(S(["ashes", "charcoal"], Text, "ashes1 %(text)s "),
-                                                     S(["bravery"], Text, "bravery1 %(text)s ")),
-                                                   L(S(["ashes", "charcoal"], Text, "ashes2 %(text)s "),
-                                                     S(["bravery"], Text, "bravery2 %(text)s "))
-                                                   ]),
-
 ContextSeeker optional parameters:
 * `rspec` - same as RegisteredAction
 * `rdescript` - same as RegisteredAction
 
-** Some Examples **
+**Some Examples**
 
 Let's say we have these two functions.
 
