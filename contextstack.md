@@ -37,10 +37,10 @@ A ContextLevel is a set of possible outcomes which can be triggered by a Registe
 A few points about the ContextSet:
 * `specTriggers` - The trigger words in the first parameter will be matched against the RegisteredActions' `rspec`. So if you have a RegisteredAction with `rspec="banana"`, it will trigger the second of the three ContextSets above. You could use either `rspec="hello"` or `rspec="goodbye"` to trigger the first.
 * `f` - The second parameter, the outcome, can be a Python function or any of the following Dragonfly actions: Text, Key, Mimic, Function, Paste. It can also be `None` if you want outcome function to do nothing. (This is often useful as a default.)
-* `parameters` - The first optional parameter, `parameters`, is a parameter or list of parameters which will be passed to the outcome function (the second parameter). If the ContextSeeker has its `use_spoken` parameter set to True, this optional parameter will be overridden by the text of the spoken words (not the spec necessarily) of the triggering RegisteredAction or other context stack action. More on this below.
-* `consume` - This is simply whether or not the triggering action should be executed. True means it shouldn't be executed.
-* `use_spoken` - If True, the outcome function will receive the words the user spoke when they used the RegisteredAction which selected this ContextSet.
-* `use_rspec` - Same as `use_spoken`, but instead of receiving the spoken words the outcome function will receive the RegisteredAction's rspec.
+* `parameters` - The first optional parameter, `parameters`, is a parameter or list of parameters which will be passed to the outcome function (the second parameter).
+* `consume` - This is simply whether or not the triggering action should be executed. `True` means it shouldn't be executed.
+* `use_spoken` - If True, the outcome function will receive the words the user spoke when they used the RegisteredAction which selected this ContextSet. This overrides `parameters`.
+* `use_rspec` - Same as `use_spoken`, but instead of receiving the spoken words the outcome function will receive the RegisteredAction's rspec. This overrides `parameters` and `use_spoken`.
 
 ContextLevel example:
 
@@ -75,23 +75,26 @@ Some examples:
 ContextSeeker optional parameters:
 * `rspec` - same as RegisteredAction
 * `rdescript` - same as RegisteredAction
-* `use_spoken` - if this is True, a list of tuples will be passed to the outcome function of the selected ContextSet, overriding any parameters passed in via the `parameters` parameter. The first value of each tuple will be a string, one of the spoken words (not the spec necessarily) of the command that selected the ContextSet. 
 
-For instance, if the following RegisteredAction command
+** Some Examples **
 
-    "my trigger %(dictation)s":        RegisteredAction(Key("a"), rspec="banana")
+Let's say we have these two functions.
 
-were used to trigger the following ContextSeeker, 
+    def close_last_spoken(spoken):
+        first = spoken[0]
+        Text("</"+first+">").execute()
+    def close_last_rspec(rspec):
+        Text("</"+rspec+">").execute()
 
-    "seek":                            ContextSeeker(None, [
-                                            L([S(["banana"], fn1, "fruit"), S(["apple"], fn2)])
-                                                            ])
+We could tie them into a MappingRule like this:
 
-then instead of function `fn1` receiving the string "fruit", it would receive a list of tuples that look like this:
-
-    [("my", 1), ("trigger", 1), ("<dictation word 1>", 1000000), ("<dictation word 2>", 1000000)]
-
-The second value in each of the tuples is a Dragonfly code describing what sort of word the first is.
+    "close last tag":               ContextSeeker([L(S(["cancel"], None),
+                                                     S(["html spoken"], close_last_spoken, use_spoken=True), 
+                                                     S(["span", "div"], close_last_rspec, use_rspec=True))
+                                                   ]),
+    "html":                         R(Text("<html>"), rspec="html spoken"), 
+    "divider":                      R(Text("<div>"), rspec="div"),
+    "span":                         R(Text("<span>"), rspec="span")
 
 ## AsynchronousAction
 
