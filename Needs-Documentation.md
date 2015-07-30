@@ -2,7 +2,7 @@
 
 [[Ergonomic break alarm|dispel]]
 
-[[FuzzyMatch|fuzzymatch]]
+[[FuzzyMatchAction|fuzzymatch]]
 
 [[settings|settings]]
 
