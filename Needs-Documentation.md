@@ -1,3 +1,5 @@
+As this stuff gets documented, it can be removed from this page.
+
 # undocumented
 
 [[Ergonomic break alarm|dispel]]
