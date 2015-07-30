@@ -2,7 +2,7 @@
 
 [[Ergonomic break alarm|dispel]]
 
-[[Fuzzy string matching for symbols|fuzzymatch]]
+[[FuzzyMatch|fuzzymatch]]
 
 [[settings|settings]]
 
