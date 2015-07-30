@@ -14,6 +14,14 @@ As this stuff gets documented, it can be removed from this page.
 
 [[status window|console]]
 
+[[sticky list]]
+
+[[automatic command mode and language switching|autoswitch]]
+
+[[SelectiveAction|selectiveaction]]
+
+[[WSR Setup|wsrsetup]]
+
 # examples needed
 [ContextSeeker](https://github.com/synkarius/caster/wiki/contextstack#contextseeker) [[examples|contextseeker_examples]]
 
