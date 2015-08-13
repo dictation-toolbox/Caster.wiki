@@ -10,6 +10,8 @@ As this stuff gets documented, it can be removed from this page.
 
 [[ConfirmAction|confirmaction]]
 
+[[BoxAction|boxaction]]
+
 [[pop-up window mechanism|xmlrpcwindow]]
 
 [[status window|console]]
