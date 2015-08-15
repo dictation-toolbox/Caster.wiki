@@ -2,7 +2,6 @@
 **Contents**
 * [What and Why](#what-and-why)
 * [Integration With the Status Window](#integration-with-the-status-window)
-* [Current Limitations](#current-limitations)
 * [How to Create and Register a Node](#how-to-create-and-register-a-node)
 
 ***
@@ -43,26 +42,25 @@ The NodeRule will reset itself to its initial state if either any of the final n
 ## Integration With the Status Window
 If the [[status window|console]] is active, the NodeRule will use it to display hints about what the next available nodes are.
 
-## Current Limitations
-Currently, NodeRule is only capable of performing Dragonfly Text actions, but that could be easily extended to any Dragonfly action type.
-
 ## How to Create and Register a Node
 ### Making Your Own `HintNode`
 To create a NodeRule, you first have to create a [HintNode](https://github.com/synkarius/caster/blob/master/caster/lib/dfplus/hint/hintnode.py) which will be passed into the NodeRule constructor. For examples, look at the [nodes directory](https://github.com/synkarius/caster/tree/master/caster/lib/dfplus/hint/nodes). A HintNode basically looks like this:
 
-    HintNode("<text to print>", [<child nodes>], ["<spec 1>", "<spec 2 etc.>"])
+    HintNode("spec", SomeDragonflyAction(), [<child nodes>], [<extras>], {<defaults>})
 
 Some further explanation:
-* `<text to print>` - a string, the same thing that would be passed into the constructor of a Dragonfly Text action. Extras and defaults will be generated automatically for Dictation and IntegerRef Dragonfly types. Choices and other Dragonfly extras are not supported yet. To use Dictation and IntegerRef in your HintNode text, just add either `%(whatever)s` or `%(whatever)d` to the text, just like you would in Dragonfly. Make sure to include the corresponding `<whatever>` in the HintNode's spec list if you put extras in the text.
+* `spec` - the same sort of spec you would use in a Dragonfly MappingRule
+* `SomeDragonflyAction` - Text, Mimic, Key, etc.
 * `<child nodes>` - a list of HintNodes, which may themselves have child nodes, etc.
-* `<spec 1> etc.` - a list of specs. In Dragonfly, you could use the `|` operator for this. With HintNode, it should be a list instead. The spec list is optional and will be created from the text if it is not provided and the text is pronounceable.
+* `<extras>` - a list of Dragonfly extras, the same kind you would use in a MappingRule (IntegerRef, Dictation, Choice, etc.)
+* `<defaults>` - a dict of default values for the extras, again, the same kind you would use in a MappingRule
 
 A few examples:
 
-    HintNode("hello node", [], ["hello node"])
-    HintNode("goodbye", [])
-    HintNode("has children", [HintNode("Fred", []), HintNode("Sally", [])])
-    HintNode("has an integer extra %(i)d", [], ["something <i>"])
+    HintNode("hello node <abc>", Text("hello node %(abc)s"), extras=[Dictation("abc")])
+    HintNode("goodbye", Mimic("go to sleep"))
+    HintNode("spell name", Function(some_function), [HintNode("Fred", Text("Fred")), HintNode("Sally", Text("Sally"))])
+    HintNode("choose [<d>]", Function(print_choice), extras=[Choice("d", {"one":1, "two":})], defaults={"d":1})
 
 ### Registering Your NodeRule with CCR (optional)
 The topmost node will be treated a little differently than the rest.
