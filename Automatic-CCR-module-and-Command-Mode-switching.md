@@ -1,4 +1,4 @@
-Caster can automatically turn CCR modules on and off based on the foreground window, as well as command mode. There's a section of the settings file that looks like this which must be modified to activate this:
+Caster can automatically turn CCR modules on and off based on the foreground window, as well as command mode. There's a section of the settings file that looks like the following which must be modified to activate this feature:
 
     "auto_com": {
         "active": true, 
